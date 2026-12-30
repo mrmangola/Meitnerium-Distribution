@@ -1,1 +1,5 @@
-{"version":"2.0.1","sha256":"288bb52cfda569b05792aa783fa428be6e48550d64a4ce1c90521f4de034351b","package":"https://github.com/mrmangola/Meitnerium-Distribution/releases/latest/download/update.mtu"}
+{
+  "version": "2.0.0",
+  "sha256": "dcea73584612bf9e180b23facc92b455372e99b11fadfd19b41c3fef3976118c",
+  "package": "https://github.com/mrmangola/Meitnerium-Distribution/releases/latest/download/update.mtu"
+}
